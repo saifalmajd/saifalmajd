@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Saif Almajd</h1>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=saifalmajd&label=Profile%20views&color=0eb48b" alt="saifalmajd" /> </p>
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=saifalmajd&label=Profile%20views&color=0eb48b&base=10000" alt="saifalmajd" /> </p>
 
 <h3 align="center">Software & Security Engineer (Mobile & Web) 🚀 From Palestine 🇵🇸</h3>
 <p align="center"> <a href="https://instagram.com/saif_almajd" target="blank"><img src="https://img.shields.io/twitter/follow/SaifAlmajd?logo=instagram&style=for-the-badge" alt="saif_almajd" /></a> <a href="https://github.com/saifalmajd" target="blank"><img src="https://img.shields.io/twitter/follow/saifalmajd?logo=github&style=for-the-badge" alt="saif_almajd" /></a> <a href="https://www.linkedin.com/in/saif-almajd/" target="blank"><img src="https://img.shields.io/twitter/follow/SaifAlmajd?logo=linkedin&style=for-the-badge" alt="saif_almajd" /></a> <a href="https://twitter.com/hsaifalmajd" target="blank"><img src="https://img.shields.io/twitter/follow/hsaifalmajd?logo=twitter&style=for-the-badge" alt="hsaifalmajd" /></a>
