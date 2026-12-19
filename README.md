@@ -1,16 +1,16 @@
 <h1 align="center">Hi 👋, I'm Saif Almajd</h1>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=syf-almjd&label=Profile%20views&color=0eb48b" alt="syf-almjd" /> </p>
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=saifalmajd&label=Profile%20views&color=0eb48b" alt="saifalmajd" /> </p>
 
 <h3 align="center">Software & Security Engineer (Mobile & Web) 🚀 From Palestine 🇵🇸</h3>
-<p align="center"> <a href="https://instagram.com/saif_almajd" target="blank"><img src="https://img.shields.io/twitter/follow/SaifAlmajd?logo=instagram&style=for-the-badge" alt="saif_almajd" /></a> <a href="https://github.com/Syf-Almjd" target="blank"><img src="https://img.shields.io/twitter/follow/Syf-Almjd?logo=github&style=for-the-badge" alt="saif_almajd" /></a> <a href="https://www.linkedin.com/in/saif-almajd/" target="blank"><img src="https://img.shields.io/twitter/follow/SaifAlmajd?logo=linkedin&style=for-the-badge" alt="saif_almajd" /></a> <a href="https://twitter.com/hsaifalmajd" target="blank"><img src="https://img.shields.io/twitter/follow/hsaifalmajd?logo=twitter&style=for-the-badge" alt="hsaifalmajd" /></a>
+<p align="center"> <a href="https://instagram.com/saif_almajd" target="blank"><img src="https://img.shields.io/twitter/follow/SaifAlmajd?logo=instagram&style=for-the-badge" alt="saif_almajd" /></a> <a href="https://github.com/saifalmajd" target="blank"><img src="https://img.shields.io/twitter/follow/saifalmajd?logo=github&style=for-the-badge" alt="saif_almajd" /></a> <a href="https://www.linkedin.com/in/saif-almajd/" target="blank"><img src="https://img.shields.io/twitter/follow/SaifAlmajd?logo=linkedin&style=for-the-badge" alt="saif_almajd" /></a> <a href="https://twitter.com/hsaifalmajd" target="blank"><img src="https://img.shields.io/twitter/follow/hsaifalmajd?logo=twitter&style=for-the-badge" alt="hsaifalmajd" /></a>
 <a href="https://pub.dev/publishers/saifalmajd.blogspot.com/packages" target="blank"><img src="https://img.shields.io/twitter/follow/saifalmajd?logo=dart&style=for-the-badge" alt="saifalmajd" /></a>
 </p>
 
 
 <p></p>
 
-<p align="center"><a href="https://saifalmajd.web.app"> <img src="https://raw.githubusercontent.com/Syf-Almjd/Syf-Almjd/088a48d03ee3ee837683a4e83aeef25f0c512753/about_me.gif" alt="SaifAlmajd" width="50"> </a> <a href="https://saifalmajd.web.app"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=2000&color=4FC114&center=true&vCenter=true&repeat=false&width=300&lines=SaifAlmajd+Portfolio!" alt="Typing SVG" /></a> <a href="https://linktr.ee/saifalmajd"> <img src="https://raw.githubusercontent.com/Syf-Almjd/Syf-Almjd/088a48d03ee3ee837683a4e83aeef25f0c512753/about_me.gif" alt="SaifAlmajd" width="50"> </a>
+<p align="center"><a href="https://saifalmajd.web.app"> <img src="https://raw.githubusercontent.com/saifalmajd/saifalmajd/088a48d03ee3ee837683a4e83aeef25f0c512753/about_me.gif" alt="SaifAlmajd" width="50"> </a> <a href="https://saifalmajd.web.app"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=2000&color=4FC114&center=true&vCenter=true&repeat=false&width=300&lines=SaifAlmajd+Portfolio!" alt="Typing SVG" /></a> <a href="https://linktr.ee/saifalmajd"> <img src="https://raw.githubusercontent.com/saifalmajd/saifalmajd/088a48d03ee3ee837683a4e83aeef25f0c512753/about_me.gif" alt="SaifAlmajd" width="50"> </a>
  <div align="center">
  
   [![StandWithPalestine](https://raw.githubusercontent.com/Safouene1/support-palestine-banner/master/StandWithPalestine.svg)](https://github.com/Safouene1/support-palestine-banner)
@@ -22,18 +22,18 @@
 <div align="center">
  <br>
 
-![Github Contributions](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Syf-Almjd&theme=chartreuse_dark)
+![Github Contributions](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saifalmajd&theme=chartreuse_dark)
 
-![Github Stats](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Syf-Almjd&theme=chartreuse_dark)&nbsp;&nbsp;
+![Github Stats](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=saifalmajd&theme=chartreuse_dark)&nbsp;&nbsp;
 &nbsp;
-![Commit Time](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Syf-Almjd&theme=chartreuse_dark&utcOffset=8)
+![Commit Time](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=saifalmajd&theme=chartreuse_dark&utcOffset=8)
 
 </div>
 
 
 <!-- 
 ## 📊 &nbsp;Stats
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=syf-almjd&show_icons=true&theme=highcontrast&hide_border=true&locale=en" alt="syf-almjd"/></img><img src="https://github-readme-stats.vercel.app/api/top-langs?username=syf-almjd&show_icons=true&theme=highcontrast&hide_border=true&locale=en&layout=compact" alt="syf-almjd"/></img>  </p>
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=saifalmajd&show_icons=true&theme=highcontrast&hide_border=true&locale=en" alt="saifalmajd"/></img><img src="https://github-readme-stats.vercel.app/api/top-langs?username=saifalmajd&show_icons=true&theme=highcontrast&hide_border=true&locale=en&layout=compact" alt="saifalmajd"/></img>  </p>
 
  -->
 <div align="center">
@@ -55,7 +55,7 @@
 
 ## About
 
-- **Now:** building LLM security tooling ([Ravel](https://github.com/Syf-Almjd/Ravel)) and agent-friendly engineering workflows ([agentic-clean-coded](https://github.com/Syf-Almjd/agentic-clean-coded)).
+- **Now:** building LLM security tooling ([Ravel](https://github.com/saifalmajd/Ravel)) and agent-friendly engineering workflows ([agentic-clean-coded](https://github.com/saifalmajd/agentic-clean-coded)).
 - **Focus:** mobile and web apps with clean architecture, application security, and AI-assisted development.
 - **Credentials:** AspireX Harvard Alumni, Computer Science (Cybersecurity) professional.
 - **Leadership:** recently tech lead for a team of developers.
@@ -64,7 +64,7 @@
 
 
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=syf-almjd&theme=dark&border_radius=20&card_width=1000)](https://git.io/streak-stats)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=saifalmajd&theme=dark&border_radius=20&card_width=1000)](https://git.io/streak-stats)
 
 ## 🌱 Continuous Learning
 
@@ -79,16 +79,16 @@ I am seeking a collaboration (preferably open-source) in the domain of security.
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Ravel**](https://github.com/Syf-Almjd/Ravel) | Zero-trust security gateway for LLM agents: a 7-stage guardrail pipeline with prompt-injection defense and RBAC | Python, FastAPI, Nuxt, Ollama |
-| [**fde-agent-kit**](https://github.com/Syf-Almjd/fde-agent-kit) | Field kit for agent work: evals, record/replay, failure rehearsal | Python |
-| [**webhook-relay**](https://github.com/Syf-Almjd/webhook-relay) | SSRF-safe, signed, retried webhook delivery | Java, Spring Boot, Postgres |
-| [**agentic-clean-coded**](https://github.com/Syf-Almjd/agentic-clean-coded) | Monorepo template where people and AI agents ship together: parallel subagents, blind evaluator, risk-labelled PRs | TypeScript, Fastify, Next.js, Flutter, Terraform, Helm |
-| [**MarkDownify**](https://github.com/Syf-Almjd/MarkDownify) | In-browser PDF, Word, Excel, PowerPoint and EPUB to Markdown converter. Nothing is uploaded | Nuxt 4, TypeScript, PWA |
-| [**cli-doc2md-mcp**](https://github.com/Syf-Almjd/cli-doc2md-mcp) | MCP server that lets Claude read local documents as compact Markdown | Node.js, MCP |
-| [**dart_secure**](https://github.com/Syf-Almjd/dart_secure) | Flutter security toolkit on pub.dev: biometrics, lockout, encryption helpers | Dart, Flutter |
-| [**uiflow**](https://github.com/Syf-Almjd/uiflow) | Flutter UI toolkit on pub.dev: themes, dialogs, validators, responsive helpers | Dart, Flutter |
-| [**flutter_clean_coded**](https://github.com/Syf-Almjd/flutter_clean_coded) | Feature-first Clean Architecture starter for Flutter teams | Dart, BLoC, GetIt, Dio |
-| [**TaskForce_HRMS**](https://github.com/Syf-Almjd/TaskForce_HRMS) | HR mobile app with photo and GPS attendance, e-leave, announcements | Flutter, Firebase |
+| [**Ravel**](https://github.com/saifalmajd/Ravel) | Zero-trust security gateway for LLM agents: a 7-stage guardrail pipeline with prompt-injection defense and RBAC | Python, FastAPI, Nuxt, Ollama |
+| [**fde-agent-kit**](https://github.com/saifalmajd/fde-agent-kit) | Field kit for agent work: evals, record/replay, failure rehearsal | Python |
+| [**webhook-relay**](https://github.com/saifalmajd/webhook-relay) | SSRF-safe, signed, retried webhook delivery | Java, Spring Boot, Postgres |
+| [**agentic-clean-coded**](https://github.com/saifalmajd/agentic-clean-coded) | Monorepo template where people and AI agents ship together: parallel subagents, blind evaluator, risk-labelled PRs | TypeScript, Fastify, Next.js, Flutter, Terraform, Helm |
+| [**MarkDownify**](https://github.com/saifalmajd/MarkDownify) | In-browser PDF, Word, Excel, PowerPoint and EPUB to Markdown converter. Nothing is uploaded | Nuxt 4, TypeScript, PWA |
+| [**cli-doc2md-mcp**](https://github.com/saifalmajd/cli-doc2md-mcp) | MCP server that lets Claude read local documents as compact Markdown | Node.js, MCP |
+| [**dart_secure**](https://github.com/saifalmajd/dart_secure) | Flutter security toolkit on pub.dev: biometrics, lockout, encryption helpers | Dart, Flutter |
+| [**uiflow**](https://github.com/saifalmajd/uiflow) | Flutter UI toolkit on pub.dev: themes, dialogs, validators, responsive helpers | Dart, Flutter |
+| [**flutter_clean_coded**](https://github.com/saifalmajd/flutter_clean_coded) | Feature-first Clean Architecture starter for Flutter teams | Dart, BLoC, GetIt, Dio |
+| [**TaskForce_HRMS**](https://github.com/saifalmajd/TaskForce_HRMS) | HR mobile app with photo and GPS attendance, e-leave, announcements | Flutter, Firebase |
 
 
 
@@ -102,7 +102,7 @@ I am seeking a collaboration (preferably open-source) in the domain of security.
 <a href="https://dribbble.com/saifalmajd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="saifalmajd" height="30" width="40" /></a>
 <a href="https://hashnode.com/@saifalmajd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="@saifalmajd" height="30" width="40" /></a>
 <a href="https://auth.geeksforgeeks.org/user/syfalm4h6f" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="syfalm4h6f" height="30" width="40" /></a>
-<a href="/https://github.com/syf-almjd.atom" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/rss.svg" alt="https://github.com/syf-almjd.atom" height="30" width="40" /></a>
+<a href="/https://github.com/saifalmajd.atom" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/rss.svg" alt="https://github.com/saifalmajd.atom" height="30" width="40" /></a>
 </p>
 
 
@@ -121,6 +121,6 @@ I am seeking a collaboration (preferably open-source) in the domain of security.
 <p align="center">
 
 <p align="center">
-  <img src="https://github.com/Syf-Almjd/Syf-Almjd/blob/files/github-contribution-grid-snake.svg" alt="snake"></center>
+  <img src="https://github.com/saifalmajd/saifalmajd/blob/files/github-contribution-grid-snake.svg" alt="snake"></center>
 </p>
-<p align="center"> <a href="https://github.com/sponsors/Syf-Almjd"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://github.com/sponsors/Syf-Almjd" /></a></p><br><be>
+<p align="center"> <a href="https://github.com/sponsors/saifalmajd"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://github.com/sponsors/saifalmajd" /></a></p><br><be>
